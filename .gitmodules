@@ -242,3 +242,7 @@
 	path = Clients/nostalro-client
 	url = https://github.com/nmeylan/nostalro-client
 	shallow = true
+[submodule "Tools/granny-ro-js"]
+	path = Tools/granny-ro-js
+	url = https://github.com/Stitchuuuu/granny-ro-js
+	shallow = true
