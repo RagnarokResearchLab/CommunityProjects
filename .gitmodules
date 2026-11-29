@@ -230,3 +230,7 @@
 	path = Servers/3ceam
 	url = https://github.com/eathena/3ceam
 	shallow = true
+[submodule "Clients/goro"]
+	path = Clients/goro
+	url = https://github.com/kivutar/goro/
+	shallow = true
