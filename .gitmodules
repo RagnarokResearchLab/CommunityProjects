@@ -234,3 +234,7 @@
 	path = Clients/goro
 	url = https://github.com/kivutar/goro/
 	shallow = true
+[submodule "Clients/open-midgard"]
+	path = Clients/open-midgard
+	url = https://github.com/Sziadan/open-midgard/
+	shallow = true
