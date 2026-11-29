@@ -238,3 +238,7 @@
 	path = Clients/open-midgard
 	url = https://github.com/Sziadan/open-midgard/
 	shallow = true
+[submodule "Clients/nostalro-client"]
+	path = Clients/nostalro-client
+	url = https://github.com/nmeylan/nostalro-client
+	shallow = true
